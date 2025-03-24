@@ -18,6 +18,7 @@
     </ul>
 </li>
 </ul>
+<!--
 <ul>
   <li><a href="https://github.com/carabowes/Luscinia/wiki/Meeting-Notes">Meeting Notes
     <ul>
@@ -57,3 +58,4 @@
   <li><a href="https://github.com/carabowes/Luscinia/wiki/Team-Contract">Team Contract</li>
   <li><a href="https://github.com/carabowes/Luscinia/wiki">Home</li>
 </ul>
+ -->
